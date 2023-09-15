@@ -1,4 +1,4 @@
-# Welcome to the semester3project wiki!
+# Welcome to my portofolio
 
 In this documentation, we are gonna show you what I worked on on my own project and group project. I will guide you through all the topics on the left and show you what I have done to show my progress and the skills I learned.
 
