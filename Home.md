@@ -9,4 +9,11 @@ Door zo een oplossing aan te bieden worden er wel banen gevuld en hebben bedrijv
 
 
 ## Concept van het groeps project
-Het groeps project gaat over Fellenoord hun website en hun tennis tournoien.
+Het groeps project gaat over Fellenoord hun website en hun tennis toernooien met hun eigen leffe circuit toernooi.
+
+eisen van de klant:
+* Per jaar een csv bestand exporteren
+* Leden kunnen toernooien inzien met alle punten die behaald zijn in dat toernooi.
+* Leden kunnen het jaar ranking zien wie de beste was van het jaar.
+* toernooien worden van knltb opgehaald vai een url en weergegeven op deknltb website.
+
